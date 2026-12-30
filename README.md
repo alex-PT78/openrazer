@@ -178,6 +178,7 @@ This will output something similar to this:
 | Razer BlackWidow V4 Tenkeyless HyperSpeed (Wired)             |  1532:02D7  |
 | Razer Blade 16 (2026)                                         |  1532:02E0  |
 | Razer Blade 18 (2026)                                         |  1532:02E1  |
+| Razer Reclusa X Mini 65%                                      |  1532:02E3  |
 | Razer Huntsman V3 HE Magnetic Tenkeyless 8KHz                 |  1532:02EA  |
 | Razer BlackWidow V3 Tenkeyless                                |  1532:0A24  |
 
@@ -335,6 +336,7 @@ This will output something similar to this:
 | ------------------------------------------------------------- | ----------- |
 | Razer Mouse Dock                                              |  1532:007E  |
 | Razer Mouse Dock Pro                                          |  1532:00A4  |
+| Razer Mouse Dock V2 Pro                                       |  1532:00F1  |
 | Razer Nostromo                                                |  1532:0111  |
 | Razer Orbweaver                                               |  1532:0113  |
 | Razer Tartarus                                                |  1532:0201  |
